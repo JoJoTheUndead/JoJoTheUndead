@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Fahad 👋
 
-<!--
-**JoJoTheUndead/JoJoTheUndead** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Civil engineering student in Saudi Arabia, building open-source tools
+for civil engineers and students.
 
-Here are some ideas to get you started:
+## 🏗️ CivilKit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[CivilKit](https://github.com/JoJoTheUndead/civilkit)** — small, tested
+Python calculators for everyday civil-engineering work:
+
+- Beam analysis (reactions, shear, moment, deflection) + diagrams
+- ACI 318 flexural & shear design, footing sizing
+- Concrete nominal mixes, rebar, section properties
+- Rankine earth pressure, Manning open-channel flow
+- English + Arabic documentation
+
+Contributions welcome — check the
+[good first issues](https://github.com/JoJoTheUndead/civilkit/issues).
